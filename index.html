@@ -1,0 +1,1521 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO / Primary Meta Tags -->
+  <title>Jú Vicente — English Teacher | Inglês para a Vida Real</title>
+  <meta name="title" content="Jú Vicente — English Teacher | Inglês para a Vida Real" />
+  <meta name="description"
+    content="Desbloqueie sua conversação em inglês com Jú Vicente. Metodologia inovadora, aulas dinâmicas e foco na comunicação efetiva. Agende sua aula experimental!" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#3b1f54" />
+  <link rel="canonical" href="https://juvicente.com.br" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://juvicente.com.br" />
+  <meta property="og:title" content="Jú Vicente — English Teacher | Inglês para a Vida Real" />
+  <meta property="og:description"
+    content="Desbloqueie sua conversação em inglês com Jú Vicente. Metodologia inovadora, aulas dinâmicas e foco na comunicação efetiva. Agende sua aula experimental!" />
+  <meta property="og:image" content="https://juvicente.com.br/src/assets/juvicente-about.png" />
+  <meta property="og:image:alt" content="Jú Vicente — English Teacher" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Jú Vicente Teacher" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://juvicente.com.br" />
+  <meta property="twitter:title" content="Jú Vicente — English Teacher | Inglês para a Vida Real" />
+  <meta property="twitter:description"
+    content="Desbloqueie sua conversação em inglês com Jú Vicente. Metodologia inovadora, aulas dinâmicas e foco na comunicação efetiva. Agende sua aula experimental!" />
+  <meta property="twitter:image" content="https://juvicente.com.br/src/assets/juvicente-about.png" />
+
+  <!-- Favicon / Brand Assets -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="/src/assets/favicon.svg" />
+
+  <!-- Google Fonts Preconnect & Style Links -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Prata&display=swap"
+    rel="stylesheet">
+
+  <!-- Direct stylesheet link to prevent unstyled flash -->
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body class="relative min-h-screen text-brand-text bg-pinterest-bg selection:bg-purple-200">
+
+  <!-- Header Navigation (Floating Island Wrapper) -->
+  <header id="main-header"
+    class="fixed top-0 left-0 w-full z-50 bg-transparent flex justify-center pt-4 px-4 md:px-8 md:pt-6 pointer-events-none transition-all duration-300">
+    <div id="nav-capsule"
+      class="max-w-[1200px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-3 rounded-full flex items-center justify-between pointer-events-auto transition-all duration-300 border border-transparent bg-transparent relative">
+
+      <!-- Logo -->
+      <img src="/src/assets/logo.svg" alt="Ju Vicente Teacher Logo"
+        class="h-12 sm:h-11 lg:h-12 xl:h-14 w-auto flex-shrink-0 group-hover:scale-105 transition-transform" />
+
+      <!-- Desktop Navigation Links -->
+      <nav
+        class="hidden lg:flex items-center gap-4 xl:gap-8 text-xs xl:text-sm font-semibold text-purple-950/70 whitespace-nowrap flex-shrink-0">
+        <a href="#sobre" class="hover:text-brand-purple transition-colors">Sobre Mim</a>
+        <a href="#metodo" class="hover:text-brand-purple transition-colors">Metodologia</a>
+        <a href="#depoimentos" class="hover:text-brand-purple transition-colors">Depoimentos</a>
+        <a href="#faq" class="hover:text-brand-purple transition-colors">Dúvidas</a>
+      </nav>
+
+      <!-- Right actions (CTA + Mobile Hamburger Toggle) -->
+      <div class="flex items-center gap-3 xl:gap-4 flex-shrink-0">
+        <!-- Sidebar / CTA Header Button -->
+        <div class="hidden sm:flex items-center">
+          <a href="#contato" class="btn-cta-primary px-4 py-2 text-xs xl:text-sm whitespace-nowrap flex-shrink-0">
+            Agendar Aula
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn"
+          class="lg:hidden p-2 text-brand-purple-dark hover:bg-purple-50 rounded-xl transition-colors cursor-pointer pointer-events-auto"
+          aria-label="Abrir menu">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path id="menu-icon-path" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+              d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Navigation (Suspended card style) -->
+      <div id="mobile-dropdown"
+        class="hidden lg:hidden bg-white/95 backdrop-blur-md border border-purple-500/5 px-6 py-6 space-y-4 absolute top-[calc(100%+0.5rem)] left-0 w-full rounded-3xl shadow-xl shadow-purple-500/5 pointer-events-auto max-h-[calc(100vh-120px)] overflow-y-auto">
+        <a href="#sobre"
+          class="mobile-nav-link block font-semibold text-purple-950/70 hover:text-brand-purple py-2">Sobre
+          Mim</a>
+        <a href="#metodo"
+          class="mobile-nav-link block font-semibold text-purple-950/70 hover:text-brand-purple py-2">Metodologia</a>
+        <a href="#depoimentos"
+          class="mobile-nav-link block font-semibold text-purple-950/70 hover:text-brand-purple py-2">Depoimentos</a>
+        <a href="#faq"
+          class="mobile-nav-link block font-semibold text-purple-950/70 hover:text-brand-purple py-2">Dúvidas</a>
+        <div class="pt-4 border-t border-purple-100">
+          <a href="#contato" class="mobile-nav-link btn-cta-primary block w-full text-center py-3">
+            Agendar Aula
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow">
+
+    <!-- Hero Section -->
+    <section class="relative w-full">
+      <!-- MOBILE & TABLET HERO (visible only below lg) -->
+      <div class="lg:hidden">
+
+        <!-- PHONE LAYOUT: Stacked image on top + text below (below md) -->
+        <div class="md:hidden">
+          <!-- Mobile Hero Image -->
+          <div class="relative w-full overflow-hidden max-h-[65vh]">
+            <img src="/src/assets/juvicente-hero-mobile.jpg" alt="Jú Vicente — English Teacher"
+              class="w-full h-full object-cover object-top" />
+            <!-- Gradient fade at the bottom -->
+            <div class="absolute bottom-0 left-0 right-0 h-28 bg-gradient-to-t from-pinterest-bg to-transparent"></div>
+          </div>
+          <!-- Phone Text Content -->
+          <div class="px-6 py-8 text-center space-y-5 -mt-8 relative z-10">
+            <h1
+              class="text-3xl sm:text-4xl font-extrabold tracking-tight text-brand-purple-dark leading-tight relative">
+              Desbloqueie sua <br />
+              <span
+                class="bg-clip-text text-transparent bg-gradient-to-r from-brand-purple to-brand-pink relative inline-block">
+                Conversação
+                <svg class="absolute -top-3 -right-5 w-5 h-5 text-brand-pink fill-current animate-pulse-slow"
+                  viewBox="0 0 24 24">
+                  <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+                </svg>
+              </span> com Jú Vicente
+            </h1>
+            <p class="text-sm sm:text-base text-purple-950/75 leading-relaxed font-medium font-sans max-w-md mx-auto">
+              Metodologia inovadora, aulas dinâmicas e foco total na comunicação efetiva. Aprenda inglês de forma prática,
+              divertida e sem julgamentos.
+            </p>
+            <div class="pt-1">
+              <a href="#contato" class="btn-cta-primary px-8 py-4 text-base w-full sm:w-auto inline-block text-center">
+                Agende sua Aula Experimental
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TABLET LAYOUT: Side-by-side grid (md to lg) -->
+        <div class="hidden md:flex items-center min-h-[85vh] pt-24 pb-12 px-8">
+          <div class="max-w-[1440px] mx-auto w-full grid grid-cols-2 gap-10 items-center">
+            <!-- Text on the left -->
+            <div class="space-y-5 text-left">
+              <h1
+                class="text-4xl font-extrabold tracking-tight text-brand-purple-dark leading-tight relative">
+                Desbloqueie sua <br />
+                <span
+                  class="bg-clip-text text-transparent bg-gradient-to-r from-brand-purple to-brand-pink relative inline-block">
+                  Conversação
+                  <svg class="absolute -top-3 -right-6 w-6 h-6 text-brand-pink fill-current animate-pulse-slow"
+                    viewBox="0 0 24 24">
+                    <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+                  </svg>
+                </span> com Jú Vicente
+              </h1>
+              <p class="text-base text-purple-950/75 leading-relaxed font-medium font-sans">
+                Metodologia inovadora, aulas dinâmicas e foco total na comunicação efetiva. Aprenda inglês de forma prática,
+                divertida e sem julgamentos, em um método exclusivo para o público feminino.
+              </p>
+              <div class="pt-2">
+                <a href="#contato" class="btn-cta-primary px-8 py-4 text-base inline-block text-center">
+                  Agende sua Aula Experimental
+                </a>
+              </div>
+            </div>
+            <!-- Image on the right -->
+            <div class="relative flex justify-center">
+              <div class="relative w-full max-w-sm overflow-hidden rounded-3xl shadow-2xl shadow-purple-500/15">
+                <img src="/src/assets/juvicente-hero-mobile.jpg" alt="Jú Vicente — English Teacher"
+                  class="w-full h-auto object-cover" />
+                <!-- Subtle gradient overlay on bottom edge -->
+                <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-black/10 to-transparent"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- DESKTOP HERO: Background image with text overlay (visible from lg up) -->
+      <div class="hidden lg:flex hero-bg relative h-screen w-full items-center pt-28 pb-12">
+        <div
+          class="max-w-[1440px] mx-auto px-6 md:px-12 w-full grid grid-cols-12 gap-8 items-center relative z-10">
+
+          <!-- Text content on the left -->
+          <div class="col-span-7 space-y-6 text-left max-w-2xl">
+            <h1
+              class="text-5xl lg:text-6xl font-extrabold tracking-tight text-brand-purple-dark leading-tight relative">
+              Desbloqueie sua <br />
+              <span
+                class="bg-clip-text text-transparent bg-gradient-to-r from-brand-purple to-brand-pink relative inline-block">
+                Conversação
+                <!-- Sparkle icon -->
+                <svg class="absolute -top-3 -right-6 w-6 h-6 text-brand-pink fill-current animate-pulse-slow"
+                  viewBox="0 0 24 24">
+                  <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+                </svg>
+              </span> com Jú Vicente
+            </h1>
+
+            <p class="text-lg text-purple-950/80 leading-relaxed font-medium font-sans">
+              Metodologia inovadora, aulas dinâmicas e foco total na comunicação efetiva. Aprenda inglês de forma prática,
+              divertida e sem julgamentos, em um método exclusivo para o público feminino.
+            </p>
+
+            <div class="flex flex-row gap-4 pt-2">
+              <a href="#contato" class="btn-cta-primary px-8 py-4 text-base text-center">
+                Agende sua Aula Experimental
+              </a>
+            </div>
+          </div>
+
+          <!-- Floating cards on the right -->
+          <div class="col-span-5 relative h-[500px] w-full">
+            <!-- Card 1: Aulas personalizadas -->
+            <div
+              class="absolute top-[3%] right-[-5%] xl:right-[-10%] bg-white rounded-3xl p-4 shadow-xl border border-purple-100/50 flex items-center gap-3 animate-bounce-slow z-20">
+              <div class="w-10 h-10 rounded-full bg-purple-50 flex items-center justify-center text-brand-purple">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-brand-text leading-tight font-sans">Aulas personalizadas</h4>
+                <p class="text-[10px] text-purple-950/60 font-semibold mt-0.5 font-sans">Feitas para seus objetivos</p>
+              </div>
+            </div>
+
+            <!-- Card 2: 300+ alunas -->
+            <div
+              class="absolute bottom-[20%] left-10 bg-white rounded-3xl p-4 shadow-xl border border-purple-100/50 flex items-center gap-3 animate-bounce-slow">
+              <div class="flex -space-x-3">
+                <div
+                  class="w-8 h-8 rounded-full bg-gradient-to-tr from-brand-purple to-brand-pink text-white border-2 border-white flex items-center justify-center text-[10px] font-bold">
+                  A</div>
+                <div
+                  class="w-8 h-8 rounded-full bg-gradient-to-tr from-indigo-500 to-purple-500 text-white border-2 border-white flex items-center justify-center text-[10px] font-bold">
+                  M</div>
+                <div
+                  class="w-8 h-8 rounded-full bg-gradient-to-tr from-pink-500 to-rose-500 text-white border-2 border-white flex items-center justify-center text-[10px] font-bold">
+                  R</div>
+                <div
+                  class="w-8 h-8 rounded-full bg-purple-200 text-purple-900 border-2 border-white flex items-center justify-center text-[10px] font-bold">
+                  +</div>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-brand-text leading-tight">300+ alunas</h4>
+                <p class="text-[10px] text-purple-950/60 font-semibold mt-0.5">Transformadas com confiança</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats-section"
+      class="bg-gradient-to-r from-brand-purple to-brand-pink py-8 text-white overflow-hidden shadow-md">
+      <div
+        class="max-w-[1440px] mx-auto px-8 md:px-16 grid grid-cols-2 md:grid-cols-4 gap-8 justify-center items-center text-center">
+        <div class="flex flex-col items-center">
+          <span class="text-3xl md:text-5xl font-extrabold font-display leading-none"><span class="stat-number"
+              data-target="5">0</span>+</span>
+          <span class="text-[10px] md:text-xs uppercase tracking-widest opacity-90 mt-2 font-bold">Anos de
+            Experiência</span>
+        </div>
+        <div class="flex flex-col items-center">
+          <span class="text-3xl md:text-5xl font-extrabold font-display leading-none"><span class="stat-number"
+              data-target="300">0</span>+</span>
+          <span class="text-[10px] md:text-xs uppercase tracking-widest opacity-90 mt-2 font-bold">Alunas</span>
+        </div>
+        <div class="flex flex-col items-center">
+          <span class="text-3xl md:text-5xl font-extrabold font-display leading-none"><span class="stat-number"
+              data-target="1000">0</span>+</span>
+          <span class="text-[10px] md:text-xs uppercase tracking-widest opacity-90 mt-2 font-bold">Horas de Aula</span>
+        </div>
+        <div class="flex flex-col items-center">
+          <span class="text-3xl md:text-5xl font-extrabold font-display leading-none"><span class="stat-number"
+              data-target="100">0</span>%</span>
+          <span class="text-[10px] md:text-xs uppercase tracking-widest opacity-90 mt-2 font-bold">Foco em
+            Conversação</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sparkles Divider Banner -->
+    <div
+      class="bg-brand-pink py-3.5 overflow-hidden relative border-y border-brand-pink-dark/10 shadow-inner flex flex-col gap-2.5 pointer-events-none select-none my-0">
+      <!-- Row 1: Cream Sparkles (Scrolling Left) -->
+      <div class="flex whitespace-nowrap overflow-hidden">
+        <div class="marquee-horizontal-left gap-12 flex items-center">
+          <div class="flex gap-12 shrink-0 items-center justify-around min-w-[100vw] text-purple-50/90 fill-current">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </div>
+          <div class="flex gap-12 shrink-0 items-center justify-around min-w-[100vw] text-purple-50/90 fill-current"
+            aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <!-- Row 2: Dark Purple Sparkles (Scrolling Right) -->
+      <div class="flex whitespace-nowrap overflow-hidden">
+        <div class="marquee-horizontal-right gap-12 flex items-center">
+          <div
+            class="flex gap-12 shrink-0 items-center justify-around min-w-[100vw] text-brand-purple-dark fill-current">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </div>
+          <div
+            class="flex gap-12 shrink-0 items-center justify-around min-w-[100vw] text-brand-purple-dark fill-current"
+            aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sobre Mim Section -->
+    <section id="sobre" class="py-20 md:py-28 bg-white scroll-mt-20">
+      <div class="max-w-[1440px] mx-auto px-8 md:px-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+          <!-- Picture Column -->
+          <div class="lg:col-span-5 relative">
+            <div class="absolute -top-6 -left-6 w-32 h-32 dotted-pattern opacity-20 rounded-3xl pointer-events-none">
+            </div>
+            <div
+              class="absolute -bottom-6 -right-6 w-32 h-32 dotted-pattern opacity-20 rounded-3xl pointer-events-none">
+            </div>
+
+            <!-- Portrait Frame -->
+            <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-purple-100 bg-purple-50">
+              <img src="/src/assets/juvicente.teacher_3724566131013921619's2026-6-14-10.56.855 story.jpg"
+                alt="Teacher Ju Vicente sorrindo"
+                class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-500" />
+            </div>
+          </div>
+
+          <!-- About Text Column -->
+          <div class="lg:col-span-7 space-y-6">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-pink">Sua Mentora</span>
+            <h2
+              class="text-3xl md:text-4xl font-extrabold text-brand-purple-dark tracking-tight flex items-center gap-3">
+              Quem é a Teacher Ju Vicente?
+              <svg class="w-6 h-6 text-brand-pink fill-current flex-shrink-0 animate-pulse-slow" viewBox="0 0 24 24">
+                <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+              </svg>
+            </h2>
+
+            <div class="space-y-4 text-purple-950/80 leading-relaxed font-medium">
+              <p>
+                Olá! Eu sou a Ju Vicente. Minha missão é ajudar mulheres a falarem inglês com confiança, naturalidade e
+                sem
+                medo de errar nas situações reais do dia a dia.
+              </p>
+              <p>
+                Acredito que aprender um novo idioma não precisa ser um processo mecânico, entediante ou focado em
+                decorebas de regras gramaticais cansativas. Minhas aulas são dinâmicas, interativas e planejadas sob
+                medida para a rotina e objetivos de cada aluna.
+              </p>
+            </div>
+
+            <!-- Why learn with Ju block -->
+            <div class="mt-8 pt-8 border-t border-purple-100">
+              <h3 class="text-lg font-bold text-brand-purple-dark mb-4">Por que aprender com a Ju?</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                <div class="space-y-2">
+                  <div class="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center text-brand-purple">
+                    <span class="font-extrabold text-sm">✓</span>
+                  </div>
+                  <h4 class="font-bold text-brand-purple-dark text-sm">Foco Conversação</h4>
+                  <p class="text-xs text-purple-950/70">Aulas estruturadas para você falar desde o primeiro dia.</p>
+                </div>
+                <div class="space-y-2">
+                  <div class="w-8 h-8 rounded-full bg-pink-100 flex items-center justify-center text-brand-pink">
+                    <span class="font-extrabold text-sm">✓</span>
+                  </div>
+                  <h4 class="font-bold text-brand-purple-dark text-sm">Aulas Práticas</h4>
+                  <p class="text-xs text-purple-950/70">Aprenda com temas da atualidade, séries e músicas.</p>
+                </div>
+                <div class="space-y-2">
+                  <div class="w-8 h-8 rounded-full bg-indigo-100 flex items-center justify-center text-brand-purple">
+                    <span class="font-extrabold text-sm">✓</span>
+                  </div>
+                  <h4 class="font-bold text-brand-purple-dark text-sm">Ambiente Seguro</h4>
+                  <p class="text-xs text-purple-950/70">Espaço acolhedor e suporte sem julgamentos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Cursos Section (Pinterest Grid Style) -->
+
+
+    <!-- Metodologia Section -->
+    <section id="metodo" class="py-20 md:py-28 bg-white scroll-mt-20">
+      <div class="max-w-[1440px] mx-auto px-0 md:px-16">
+
+        <div class="text-center max-w-xl mx-auto mb-16 space-y-4 px-8 md:px-0">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-pink">Pilares de Ensino</span>
+          <h2
+            class="text-3xl md:text-4xl font-extrabold text-brand-purple-dark tracking-tight flex items-center justify-center gap-3">
+            A Metodologia do Destrave
+            <svg class="w-6 h-6 text-brand-purple fill-current flex-shrink-0 animate-pulse-slow" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </h2>
+          <p class="text-purple-950/70 font-medium">Construída para vencer a barreira da timidez e criar falantes
+            autônomos.</p>
+        </div>
+
+        <!-- Three columns of methodology benefits (responsive carousel on mobile) -->
+        <div id="metodo-carousel"
+          class="flex flex-row overflow-x-auto snap-x snap-mandatory scrollbar-none gap-4 pb-6 px-8 md:px-0 md:pb-0 md:grid md:grid-cols-3 md:gap-12 md:overflow-visible relative">
+
+          <!-- Pillar 1 -->
+          <div
+            class="text-center space-y-4 flex flex-col items-center bg-white md:bg-transparent p-8 md:p-0 rounded-[2rem] border border-purple-500/5 md:border-none shadow-sm md:shadow-none w-[80vw] sm:w-[320px] shrink-0 snap-center md:w-auto md:shrink md:snap-none transition-all">
+            <div
+              class="w-16 h-16 rounded-2xl bg-purple-50 flex items-center justify-center border border-purple-100 text-brand-purple hover:bg-brand-purple hover:text-white transition-all duration-300">
+              <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-brand-purple-dark">Foco 100% na Prática</h3>
+            <p class="text-sm text-purple-950/70 leading-relaxed max-w-sm font-medium">
+              Você fala inglês ativamente desde o primeiro minuto de aula, simulando situações e conexões interativas de
+              viagens, intercâmbios e carreira.
+            </p>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div
+            class="text-center space-y-4 flex flex-col items-center bg-white md:bg-transparent p-8 md:p-0 rounded-[2rem] border border-purple-500/5 md:border-none shadow-sm md:shadow-none w-[80vw] sm:w-[320px] shrink-0 snap-center md:w-auto md:shrink md:snap-none transition-all">
+            <div
+              class="w-16 h-16 rounded-2xl bg-pink-50 flex items-center justify-center border border-pink-100 text-brand-pink hover:bg-brand-pink hover:text-white transition-all duration-300">
+              <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-brand-purple-dark">Ambiente Acolhedor</h3>
+            <p class="text-sm text-purple-950/70 leading-relaxed max-w-sm font-medium">
+              Espaço seguro livre de julgamentos, idealizado para que você erre sem receio, aprenda com o erro e ganhe
+              segurança sob suporte acolhedor e atencioso.
+            </p>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div
+            class="text-center space-y-4 flex flex-col items-center bg-white md:bg-transparent p-8 md:p-0 rounded-[2rem] border border-purple-500/5 md:border-none shadow-sm md:shadow-none w-[80vw] sm:w-[320px] shrink-0 snap-center md:w-auto md:shrink md:snap-none transition-all">
+            <div
+              class="w-16 h-16 rounded-2xl bg-indigo-50 flex items-center justify-center border border-indigo-100 text-indigo-600 hover:bg-indigo-600 hover:text-white transition-all duration-300">
+              <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-brand-purple-dark">Material Atualizado</h3>
+            <p class="text-sm text-purple-950/70 leading-relaxed max-w-sm font-medium">
+              Substituição de livros didáticos tradicionais e engessados por notícias, vídeos do YouTube, trechos de
+              séries e conteúdos reais de falantes nativos.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Carousel Indicators (Mobile Only) -->
+        <div class="flex justify-center gap-2 mt-4 md:hidden">
+          <button class="metodo-dot w-2.5 h-2.5 rounded-full bg-brand-purple transition-all duration-300"
+            aria-label="Slide 1"></button>
+          <button class="metodo-dot w-2.5 h-2.5 rounded-full bg-purple-200 transition-all duration-300"
+            aria-label="Slide 2"></button>
+          <button class="metodo-dot w-2.5 h-2.5 rounded-full bg-purple-200 transition-all duration-300"
+            aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="depoimentos" class="py-20 md:py-28 bg-[#FAF5FF] overflow-hidden scroll-mt-20 relative">
+      <div class="max-w-[1440px] mx-auto px-6 md:px-12 relative">
+        <!-- Mobile Title (Hidden on desktop) -->
+        <div class="block lg:hidden text-center mb-10">
+          <span
+            class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-brand-purple/20 bg-brand-purple/5 text-brand-purple font-sans text-[12px] uppercase tracking-[0.15em] mb-4 font-bold">
+            <!-- Instagram Icon -->
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+            </svg>
+            Depoimentos do Instagram
+          </span>
+          <h2 class="text-3xl font-extrabold text-brand-purple-dark flex items-center justify-center gap-2">
+            <span>O que dizem as <span class="italic text-brand-pink font-serif relative inline-block">
+                alunas
+                <svg class="absolute -top-1.5 -right-5 w-4 h-4 text-brand-pink fill-current animate-pulse-slow"
+                  viewBox="0 0 24 24">
+                  <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+                </svg>
+              </span></span>
+          </h2>
+          <div class="flex items-center justify-center gap-1 mt-3 text-amber-500">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            <span class="text-xs font-semibold text-purple-950/70 ml-2">5.0 no Instagram</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col lg:grid lg:grid-cols-3 gap-8 lg:gap-12 items-center">
+          <!-- Left Slider Column (runs from bottom to top) -->
+          <div
+            class="relative w-full lg:w-full h-auto lg:h-[600px] overflow-hidden rounded-3xl lg:bg-purple-950/[0.02] lg:p-2">
+            <!-- Gradient masks -->
+            <div
+              class="absolute top-0 bottom-0 left-0 w-6 bg-gradient-to-r from-[#FAF5FF] to-transparent z-20 pointer-events-none block lg:hidden">
+            </div>
+            <div
+              class="absolute top-0 bottom-0 right-0 w-6 bg-gradient-to-l from-[#FAF5FF] to-transparent z-20 pointer-events-none block lg:hidden">
+            </div>
+            <div
+              class="absolute top-0 left-0 right-0 h-24 bg-gradient-to-b from-[#FAF5FF] to-transparent z-20 pointer-events-none hidden lg:block">
+            </div>
+            <div
+              class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-[#FAF5FF] to-transparent z-20 pointer-events-none hidden lg:block">
+            </div>
+
+            <div
+              class="flex flex-row lg:flex-col gap-4 lg:gap-6 w-max lg:w-full marquee-left-mobile marquee-up-desktop py-4 lg:py-4">
+              <!-- Group 1 -->
+              <!-- Card 1 -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "As aulas destravaram meu inglês! Antes eu tinha pânico de falar em público, hoje apresento relatórios
+                  na multinacional com muita segurança."
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-1f.jpg" alt="Mariana Silva"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Mariana Silva</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Método super dinâmico! Falamos sobre séries, notícias e músicas reais. Nada daquela decoreba
+                  cansativa de gramática tradicional. Recomendo demais!"
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-5f.jpg" alt="Beatriz Souza"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Beatriz Souza</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Excelente mentora! Fiz a preparação para entrevistas e fui aprovada em uma vaga remota para a Europa.
+                  Ela ensina o que o mercado global pede."
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-2f.jpg" alt="Camila Oliveira"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Camila Oliveira</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 4 -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Estava muito travada e com medo de errar. A Jú cria um ambiente tão acolhedor que o aprendizado flui
+                  e minha autoconfiança decolou!"
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-6f.jpg" alt="Larissa Santos"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Larissa Santos</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Duplicates for marquee-up/left -->
+              <!-- Card 1 Duplicate -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "As aulas destravaram meu inglês! Antes eu tinha pânico de falar em público, hoje apresento relatórios
+                  na multinacional com muita segurança."
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-1f.jpg" alt="Mariana Silva"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Mariana Silva</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2 Duplicate -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Método super dinâmico! Falamos sobre séries, notícias e músicas reais. Nada daquela decoreba
+                  cansativa de gramática tradicional. Recomendo demais!"
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-5f.jpg" alt="Beatriz Souza"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Beatriz Souza</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3 Duplicate -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Excelente mentora! Fiz a preparação para entrevistas e fui aprovada em uma vaga remota para a Europa.
+                  Ela ensina o que o mercado global pede."
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-2f.jpg" alt="Camila Oliveira"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Camila Oliveira</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 4 Duplicate -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Estava muito travada e com medo de errar. A Jú cria um ambiente tão acolhedor que o aprendizado flui
+                  e minha autoconfiança decolou!"
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-6f.jpg" alt="Larissa Santos"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Larissa Santos</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Center Column (desktop only) -->
+          <div class="hidden lg:flex flex-col justify-center items-center text-center h-full px-6">
+            <span
+              class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-brand-purple/20 bg-brand-purple/5 text-brand-purple font-sans text-[12px] uppercase tracking-[0.15em] mb-4 font-bold">
+              <!-- Instagram Icon -->
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+              </svg>
+              Depoimentos do Instagram
+            </span>
+            <h2 class="text-4xl font-extrabold text-brand-purple-dark leading-tight">
+              O que dizem as <br>
+              <span class="italic text-brand-pink font-serif relative inline-block">
+                alunas
+                <svg class="absolute -top-1 -right-6 w-5 h-5 text-brand-pink fill-current animate-pulse-slow"
+                  viewBox="0 0 24 24">
+                  <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+                </svg>
+              </span>
+            </h2>
+            <p class="text-purple-950/70 mt-4 max-w-[280px] text-sm leading-relaxed font-medium">
+              A satisfação e a evolução de mulheres que conquistaram a fluência e a confiança no inglês da vida real.
+            </p>
+            <div class="flex items-center justify-center gap-1 mt-4 text-amber-500">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              <span class="text-xs font-bold text-purple-950/70 ml-2">5.0 no Instagram</span>
+            </div>
+          </div>
+
+          <!-- Right Slider Column (runs from top to bottom) -->
+          <div
+            class="relative w-full lg:w-full h-auto lg:h-[600px] overflow-hidden rounded-3xl lg:bg-purple-950/[0.02] lg:p-2">
+            <!-- Gradient masks -->
+            <div
+              class="absolute top-0 bottom-0 left-0 w-6 bg-gradient-to-r from-[#FAF5FF] to-transparent z-20 pointer-events-none block lg:hidden">
+            </div>
+            <div
+              class="absolute top-0 bottom-0 right-0 w-6 bg-gradient-to-l from-[#FAF5FF] to-transparent z-20 pointer-events-none block lg:hidden">
+            </div>
+            <div
+              class="absolute top-0 left-0 right-0 h-24 bg-gradient-to-b from-[#FAF5FF] to-transparent z-20 pointer-events-none hidden lg:block">
+            </div>
+            <div
+              class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-[#FAF5FF] to-transparent z-20 pointer-events-none hidden lg:block">
+            </div>
+
+            <div
+              class="flex flex-row lg:flex-col gap-4 lg:gap-6 w-max lg:w-full marquee-right-mobile marquee-down-desktop py-4 lg:py-4">
+              <!-- Group 1 -->
+              <!-- Card 5 -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Clube de Conversação sensacional! Temas super atuais e simulações práticas que nos ajudam a falar o
+                  inglês da vida real. Vale cada centavo!"
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-3f.jpg" alt="Juliana Costa"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Juliana Costa</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 6 -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Achei que inglês não era para mim. Com as aulas da Jú, ganhei segurança para viajar e me comunicar no
+                  exterior sem passar aperto."
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-7f.jpg" alt="Carolina Alves"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Carolina Alves</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 7 -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Didática nota mil! A Jú entende as dificuldades profissionais e adapta todo o material e tópicos para
+                  a nossa rotina real de trabalho."
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-4f.jpg" alt="Fernanda Lima"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Fernanda Lima</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 8 -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Consigo conciliar as aulas com minha rotina corrida e o progresso é visível. Foco total em
+                  conversação desde a primeira sessão!"
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-8f.jpg" alt="Amanda Rodrigues"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Amanda Rodrigues</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Duplicates for marquee-down/right -->
+              <!-- Card 5 Duplicate -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Clube de Conversação sensacional! Temas super atuais e simulações práticas que nos ajudam a falar o
+                  inglês da vida real. Vale cada centavo!"
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-3f.jpg" alt="Juliana Costa"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Juliana Costa</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 6 Duplicate -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Achei que inglês não era para mim. Com as aulas da Jú, ganhei segurança para viajar e me comunicar no
+                  exterior sem passar aperto."
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-7f.jpg" alt="Carolina Alves"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Carolina Alves</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 7 Duplicate -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Didática nota mil! A Jú entende as dificuldades profissionais e adapta todo o material e tópicos para
+                  a nossa rotina real de trabalho."
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-4f.jpg" alt="Fernanda Lima"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Fernanda Lima</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 8 Duplicate -->
+              <div
+                class="bg-white p-4 sm:p-5 md:p-6 rounded-2xl md:rounded-[2rem] border border-purple-500/5 shadow-sm flex flex-col justify-between gap-4 md:gap-5">
+                <p class="text-purple-950/80 text-[13px] md:text-sm leading-relaxed font-medium">
+                  "Consigo conciliar as aulas com minha rotina corrida e o progresso é visível. Foco total em
+                  conversação desde a primeira sessão!"
+                </p>
+                <div class="flex items-center justify-between pt-3 border-t border-purple-100/50">
+                  <div class="flex items-center gap-3">
+                    <img src="/src/assets/testimonials/perfil-8f.jpg" alt="Amanda Rodrigues"
+                      class="w-10 h-10 rounded-full object-cover">
+                    <div>
+                      <h4 class="font-bold text-brand-purple-dark text-sm leading-tight">Amanda Rodrigues</h4>
+                      <div class="flex gap-0.5 text-amber-500 text-[10px] mt-1">★★★★★</div>
+                    </div>
+                  </div>
+                  <div class="text-pink-500 opacity-90">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 md:py-24 bg-[#FAF5FF] border-t border-purple-100/30 scroll-mt-20">
+      <div class="max-w-[800px] mx-auto px-8">
+
+        <div class="text-center mb-16 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-pink">Tire suas dúvidas</span>
+          <h2
+            class="text-3xl md:text-5xl font-extrabold text-brand-purple-dark tracking-tight flex items-center justify-center gap-3">
+            Dúvidas Frequentes
+            <svg class="w-6 h-6 text-brand-pink fill-current flex-shrink-0 animate-pulse-slow" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </h2>
+          <p class="text-purple-950/70 font-medium">Respostas para as perguntas mais comuns sobre o processo.</p>
+        </div>
+
+        <!-- FAQ Accordion List -->
+        <div class="space-y-4">
+          <!-- Item 1 -->
+          <div class="border-b border-purple-100 pb-4">
+            <button
+              class="faq-toggle w-full flex items-center justify-between py-4 text-left font-bold text-lg text-brand-purple-dark hover:text-brand-purple transition-colors group cursor-pointer">
+              <span>Como funciona a primeira sessão?</span>
+              <svg
+                class="w-5 h-5 text-brand-purple-dark/60 group-hover:text-brand-purple transition-transform duration-300 transform"
+                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <p class="text-purple-950/80 text-sm leading-relaxed pb-4 font-medium">
+                Fazemos uma sessão inicial para entender seu nível de inglês atual, mapear suas maiores dificuldades
+                (como timidez ou falta de vocabulário) e conhecer seus objetivos (carreira, viagens ou dia a dia). A
+                partir disso, desenhamos seu plano de destrave personalizado.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="border-b border-purple-100 pb-4">
+            <button
+              class="faq-toggle w-full flex items-center justify-between py-4 text-left font-bold text-lg text-brand-purple-dark hover:text-brand-purple transition-colors group cursor-pointer">
+              <span>As aulas são individuais ou em grupo?</span>
+              <svg
+                class="w-5 h-5 text-brand-purple-dark/60 group-hover:text-brand-purple transition-transform duration-300 transform"
+                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <p class="text-purple-950/80 text-sm leading-relaxed pb-4 font-medium">
+                Oferecemos as duas opções! Você pode optar pelas aulas individuais (mentoria focada 100% nas suas
+                necessidades específicas) ou participar do nosso Clube de Conversação em pequenos grupos. Em ambos os
+                casos, o foco é a prática ativa e o ambiente é exclusivo para mulheres.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="border-b border-purple-100 pb-4">
+            <button
+              class="faq-toggle w-full flex items-center justify-between py-4 text-left font-bold text-lg text-brand-purple-dark hover:text-brand-purple transition-colors group cursor-pointer">
+              <span>Para quem são as aulas? Existe alguma restrição?</span>
+              <svg
+                class="w-5 h-5 text-brand-purple-dark/60 group-hover:text-brand-purple transition-transform duration-300 transform"
+                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <p class="text-purple-950/80 text-sm leading-relaxed pb-4 font-medium">
+                Sim! O atendimento da Jú Vicente é <strong>exclusivo para mulheres</strong>. Criamos um ambiente
+                acolhedor, seguro e livre de julgamentos, ideal para que profissionais, estudantes e viajantes possam
+                destravar a fala com total confiança e sem vergonha de errar.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="border-b border-purple-100 pb-4">
+            <button
+              class="faq-toggle w-full flex items-center justify-between py-4 text-left font-bold text-lg text-brand-purple-dark hover:text-brand-purple transition-colors group cursor-pointer">
+              <span>Preciso comprar material didático?</span>
+              <svg
+                class="w-5 h-5 text-brand-purple-dark/60 group-hover:text-brand-purple transition-transform duration-300 transform"
+                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="text-purple-950/80 text-sm leading-relaxed pb-4 font-medium space-y-2">
+                <p>
+                  Não! Todo o material didático digital e de apoio já está incluso no valor das aulas. Além disso, ao se
+                  tornar aluna você recebe um pacote completo de benefícios:
+                </p>
+                <ul class="list-disc pl-5 space-y-1 mt-1">
+                  <li><strong>Gravação de todos os encontros ao vivo</strong> (no Zoom) para você assistir caso precise
+                    faltar;</li>
+                  <li><strong>Suporte individual via Telegram</strong> de segunda a sexta, das 08h às 18h, para tirar
+                    qualquer dúvida;</li>
+                  <li><strong>Plano de estudos diário</strong> com atividades práticas e interativas para fixação;</li>
+                  <li><strong>4 aulas exclusivas de conversação</strong>;</li>
+                  <li><strong>Área das Alunas no Notion</strong> organizada com seus materiais e progresso;</li>
+                  <li>Acesso ao <strong>Clube do Livro</strong> de inglês;</li>
+                  <li><strong>Kit Físico Personalizado</strong> enviado para sua casa (com caderneta, caneta, marcador
+                    de páginas e ecobag da Teacher Ju).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="border-b border-purple-100 pb-4">
+            <button
+              class="faq-toggle w-full flex items-center justify-between py-4 text-left font-bold text-lg text-brand-purple-dark hover:text-brand-purple transition-colors group cursor-pointer">
+              <span>Qual é a duração, frequência e horários das aulas?</span>
+              <svg
+                class="w-5 h-5 text-brand-purple-dark/60 group-hover:text-brand-purple transition-transform duration-300 transform"
+                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="text-purple-950/80 text-sm leading-relaxed pb-4 font-medium space-y-2">
+                <p>
+                  As turmas acontecem de <strong>segunda a sexta-feira</strong>, com opções de horários às <strong>08h,
+                    12h e 17h</strong>.
+                </p>
+                <p>
+                  Cada aula ao vivo tem a duração de <strong>1h30 (90 minutos)</strong>, ocorrendo <strong>1 vez por
+                    semana via Zoom</strong>.
+                </p>
+                <p class="text-xs italic text-purple-950/60 mt-1">
+                  *Observação: A Jú não trabalha no período da noite, mas todas as aulas são gravadas para que você
+                  possa assistir quando quiser caso tenha algum imprevisto.*
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Still have questions card -->
+        <div class="mt-16 bg-purple-50/50 rounded-3xl p-8 border border-purple-100/50 text-center space-y-3">
+          <p class="text-xs font-bold text-purple-950/50 uppercase tracking-wider">Ainda tem dúvidas?</p>
+          <a href="https://www.instagram.com/juvicente.teacher/" target="_blank"
+            class="inline-flex items-center gap-2 font-bold text-brand-purple hover:text-brand-pink transition-colors group">
+            <span>Fale comigo diretamente no Instagram</span>
+            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none"
+              viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sparkles Divider Banner -->
+    <div
+      class="bg-brand-pink py-3.5 overflow-hidden relative border-y border-brand-pink-dark/10 shadow-inner flex flex-col gap-2.5 pointer-events-none select-none my-0">
+      <!-- Row 1: Cream Sparkles (Scrolling Left) -->
+      <div class="flex whitespace-nowrap overflow-hidden">
+        <div class="marquee-horizontal-left gap-12 flex items-center">
+          <div class="flex gap-12 shrink-0 items-center justify-around min-w-[100vw] text-purple-50/90 fill-current">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </div>
+          <div class="flex gap-12 shrink-0 items-center justify-around min-w-[100vw] text-purple-50/90 fill-current"
+            aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <!-- Row 2: Dark Purple Sparkles (Scrolling Right) -->
+      <div class="flex whitespace-nowrap overflow-hidden">
+        <div class="marquee-horizontal-right gap-12 flex items-center">
+          <div
+            class="flex gap-12 shrink-0 items-center justify-around min-w-[100vw] text-brand-purple-dark fill-current">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </div>
+          <div
+            class="flex gap-12 shrink-0 items-center justify-around min-w-[100vw] text-brand-purple-dark fill-current"
+            aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Final & Contato Section -->
+    <section id="contato" class="py-20 md:py-24 bg-white scroll-mt-20">
+      <div class="max-w-[1440px] mx-auto px-8 md:px-16">
+        <div
+          class="bg-gradient-to-r from-brand-purple to-brand-pink rounded-[3rem] p-8 md:p-16 text-white text-center relative overflow-hidden shadow-xl shadow-purple-500/10">
+          <div class="absolute -top-10 -left-10 w-40 h-40 bg-white/5 rounded-full blur-2xl pointer-events-none"></div>
+          <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-white/5 rounded-full blur-2xl pointer-events-none">
+          </div>
+
+          <div class="max-w-2xl mx-auto space-y-6 relative z-10">
+            <h2
+              class="text-3xl md:text-5xl font-extrabold tracking-tight flex flex-col md:flex-row items-center justify-center gap-2 md:gap-3">
+              <span>Pronto para Dar o Próximo Passo no Seu Inglês?</span>
+              <svg class="w-8 h-8 text-yellow-200 fill-current flex-shrink-0 animate-pulse-slow" viewBox="0 0 24 24">
+                <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" />
+              </svg>
+            </h2>
+            <p class="text-purple-100 text-sm md:text-base leading-relaxed">
+              Não perca mais tempo hesitando e comece a falar inglês com confiança e autonomia hoje mesmo. Agende sua
+              sessão de conversação experimental.
+            </p>
+
+            <!-- Button to Instagram -->
+            <div class="pt-6 flex justify-center">
+              <a href="https://www.instagram.com/juvicente.teacher/" target="_blank"
+                class="bg-white hover:bg-purple-50 text-brand-purple-dark font-bold px-8 py-4 rounded-2xl shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5 active:translate-y-0 text-base inline-flex items-center gap-2 pointer-events-auto">
+                <!-- Instagram Icon -->
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.002 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                </svg>
+                <span>Falar com a Teacher no Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-purple-100 py-12">
+    <div class="max-w-[1440px] mx-auto px-8 md:px-16 flex flex-col md:flex-row justify-between items-center gap-8">
+
+      <!-- Logo Footer -->
+      <div class="flex flex-col items-center md:items-start gap-2">
+        <div class="flex items-center gap-2">
+          <img src="/src/assets/logo.svg" alt="Logo footer" class="h-24 w-auto" />
+        </div>
+        <p class="text-xs text-purple-950/65 max-w-xs text-center md:text-left mt-1 font-medium">
+          Inglês descomplicado e exclusivo para mulheres destravarem a conversação prática no dia a dia.
+        </p>
+      </div>
+
+      <!-- Links columns -->
+      <div class="flex flex-wrap gap-8 md:gap-12 justify-center text-sm font-semibold text-purple-950/70">
+        <a href="#sobre" class="hover:text-brand-purple transition-colors">Sobre Mim</a>
+        <a href="#cursos" class="hover:text-brand-purple transition-colors">Cursos</a>
+        <a href="#metodo" class="hover:text-brand-purple transition-colors">Metodologia</a>
+        <a href="#depoimentos" class="hover:text-brand-purple transition-colors">Depoimentos</a>
+        <a href="#faq" class="hover:text-brand-purple transition-colors">Dúvidas</a>
+      </div>
+
+      <!-- Social Media / Contact -->
+      <div class="flex flex-col items-center md:items-end gap-2.5">
+        <span class="text-xs font-bold text-purple-950/60 uppercase tracking-widest">Contato</span>
+        <div class="flex gap-4 text-xs font-semibold text-purple-950/65 mt-1">
+          <a href="https://www.instagram.com/juvicente.teacher/" target="_blank"
+            class="hover:text-brand-purple transition-colors">Instagram</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div
+      class="max-w-[1440px] mx-auto px-8 md:px-16 mt-12 pt-8 border-t border-purple-100 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-purple-950/50 font-medium">
+      <div>
+        &copy; 2026 Ju Vicente. Todos os direitos reservados.
+      </div>
+      <div class="flex gap-6">
+        <a href="https://www.instagram.com/alexsander.code/" target="_blank" class="hover:underline">Criado por
+          <span class="font-bold text-brand-purple">@alexsander.code</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Playfair Display', 'Prata', serif;
+  
+  --color-brand-purple: #8c5cb8;
+  --color-brand-purple-dark: #3b1f54;
+  --color-brand-purple-light: #f4edf8;
+  --color-brand-pink: #d25b8f;
+  --color-brand-pink-dark: #8a355f;
+  --color-brand-pink-light: #faf0f5;
+  --color-brand-text: #2b1d38;
+  --color-pinterest-bg: #f9f6f9;
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-pinterest-bg text-brand-text selection:bg-brand-purple-light selection:text-brand-purple-dark overflow-x-hidden min-h-screen flex flex-col;
+    font-family: var(--font-sans);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom Responsive Hero Background */
+.hero-bg {
+  background-image: url('/src/assets/juvicente-hero.webp');
+  background-size: cover;
+  background-position: 80% center;
+  background-repeat: no-repeat;
+}
+
+@media (min-width: 1024px) {
+  .hero-bg {
+    background-position: right center;
+  }
+}
+
+/* Pinterest style cards and shadows */
+.pinterest-card {
+  @apply bg-white rounded-3xl border border-purple-500/5 transition-all duration-300;
+  box-shadow: 0 4px 30px -10px rgba(76, 29, 149, 0.05), 0 1px 3px rgba(76, 29, 149, 0.02);
+}
+
+.pinterest-card:hover {
+  @apply -translate-y-1.5;
+  box-shadow: 0 20px 40px -15px rgba(76, 29, 149, 0.12), 0 1px 5px rgba(76, 29, 149, 0.03);
+}
+
+/* Custom styled scrollbar matching theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF5FF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8b4fe;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c084fc;
+}
+
+/* Slider active/inactive transitions */
+.testimonial-slide {
+  @apply transition-all duration-500;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Custom visual micro-details */
+.dotted-pattern {
+  background-image: radial-gradient(#a855f7 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.btn-cta, .btn-cta-primary, .btn-cta-secondary {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-weight: 700;
+  border-radius: 1rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn-cta-primary {
+  @apply bg-gradient-to-r from-brand-purple to-brand-pink text-white hover:shadow-lg hover:shadow-purple-500/20 hover:-translate-y-0.5 active:translate-y-0;
+}
+
+.btn-cta-secondary {
+  @apply border-2 border-brand-purple/20 text-brand-purple hover:border-brand-purple hover:bg-brand-purple/5;
+}
+
+/* Floating Card Keyframes & Animations */
+@keyframes bounce-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 0.97;
+  }
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 5s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+/* Lenis Smooth Scroll CSS recommendations */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Infinite vertical scrolling marquee (Desktop) */
+@keyframes marquee-up {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes marquee-down {
+  0% {
+    transform: translateY(-50%);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Infinite horizontal scrolling marquee (Mobile/Tablet) */
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Responsive marquee applications */
+@media (min-width: 1024px) {
+  .marquee-up-desktop {
+    animation: marquee-up 35s linear infinite;
+  }
+  .marquee-down-desktop {
+    animation: marquee-down 35s linear infinite;
+  }
+  .marquee-up-desktop>div,
+  .marquee-down-desktop>div {
+    width: 100% !important;
+    flex-shrink: 0 !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .marquee-left-mobile {
+    animation: marquee-left 30s linear infinite;
+  }
+  .marquee-right-mobile {
+    animation: marquee-right 30s linear infinite;
+  }
+  .marquee-left-mobile>div,
+  .marquee-right-mobile>div {
+    width: 280px !important;
+    flex-shrink: 0 !important;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .marquee-left-mobile>div,
+  .marquee-right-mobile>div {
+    width: 320px !important;
+  }
+}
+
+/* Hide scrollbar utility */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* General Horizontal Marquees for Sparkles Banner */
+.marquee-horizontal-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-left 35s linear infinite;
+}
+
+.marquee-horizontal-right {
+  display: flex;
+  width: max-content;
+  animation: marquee-right 35s linear infinite;
+}
+
+
